@@ -1,0 +1,20 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# User interface
+streamlit
+
+# Document processing
+pymupdf
+python-docx
+python-pptx
+reportlab
+
+# Research and API integration
+requests
+
+# Testing
+pytest
+httpx

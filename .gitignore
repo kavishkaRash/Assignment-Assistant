@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Original lecture materials - never commit
+Lecture-Notes/
+
+# Private assignment content - never commit
+Assignments/
+
+# Local knowledge base and extracted content
+Knowledge-Base/
+
+# Generated documents and reports
+Generated-Reports/
+
+# Backups
+Backups/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+
+
+# Backup files
+*.backup
